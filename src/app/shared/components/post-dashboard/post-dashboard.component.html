@@ -1,0 +1,20 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-12 my-4">
+            <button
+            routerLink="/posts/addposts"
+            mat-raised-button color="accent">
+                Add Post
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-4 my-3" *ngFor="let post of postsArr; trackBy : trackById">
+            <app-post-cards [postObj]="post"></app-post-cards>
+        </div>
+    </div>
+</div>
+

@@ -1,0 +1,14 @@
+<mat-card class="example-card h-100">
+  <mat-card-title>{{postObj.title}}</mat-card-title>
+  <mat-card-content>
+    <p>{{postObj.content}}</p>
+    <!-- {{postObj.content | summary}} -->
+  </mat-card-content>
+  <mat-card-actions>
+   <button
+   [routerLink]="['/posts',postObj.id]"
+   mat-stroked-button color="primary">
+        Read More...
+   </button>
+  </mat-card-actions>
+</mat-card>

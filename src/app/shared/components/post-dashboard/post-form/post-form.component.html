@@ -1,0 +1,29 @@
+<mat-card>
+    <mat-card-content>
+        <form [formGroup]="postForm" (ngSubmit)="onSubmit()">
+            <div class="form-group">
+                <label for="title">Title<sup class="text-danger">*</sup></label>
+                <input 
+                formControlName="title"
+                type="text" class="form-control">
+            </div>
+
+            <div class="form-group">
+                <label for="content">Content<sup class="text-danger">*</sup></label>
+                <input 
+                formControlName="content"
+                type="text" class="form-control">
+            </div>
+
+            <div class="form-group">
+                <label for="postId">PostId<sup class="text-danger">*</sup></label>
+                <input 
+                formControlName="postId"
+                type="text" class="form-control">
+            </div>
+
+            <button *ngIf="!isInEditMode" mat-raised-button color="primary" class="w-100">Add Post</button>
+            <button (click)="onUpdate()" *ngIf="isInEditMode" type="button" mat-raised-button color="primary" class="w-100">Update Post</button>
+        </form>
+    </mat-card-content>
+</mat-card>
